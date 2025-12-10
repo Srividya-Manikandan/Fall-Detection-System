@@ -1,0 +1,106 @@
+image,actual,predicted
+fall001.jpg,fall,fall
+fall002.jpg,fall,sitting
+fall003.jpg,fall,fall
+fall004.jpg,fall,fall
+fall005.jpg,fall,fall
+fall006.jpg,fall,fall
+fall007.jpg,fall,fall
+fall008.jpg,fall,fall
+fall009.jpg,fall,fall
+fall010.jpg,fall,fall
+fall011.jpg,fall,fall
+fall012.jpg,fall,fall
+fall014.jpg,fall,fall
+fall015.jpg,fall,fall
+fall016.jpg,fall,fall
+fall017.jpg,fall,fall
+fall018.jpg,fall,fall
+fall020.jpg,fall,fall
+fall021.jpg,fall,fall
+fall022.jpg,fall,fall
+fall023.jpg,fall,fall
+fall024.jpg,fall,fall
+fall025.jpg,fall,fall
+fall027.jpg,fall,fall
+fall028.jpg,fall,fall
+fall029.jpg,fall,fall
+fall031.jpg,fall,fall
+fall032.jpg,fall,fall
+fall033.jpg,fall,fall
+fall034.jpg,fall,fall
+fall035.jpg,fall,fall
+fall036.jpg,fall,fall
+fall037.jpg,fall,sitting
+fall039.jpg,fall,fall
+fall040.jpg,fall,fall
+fall041.jpg,fall,fall
+fall042.jpg,fall,fall
+fall043.jpg,fall,fall
+fall044.jpg,fall,fall
+fall045.jpg,fall,fall
+fall046.jpg,fall,fall
+fall047.jpg,fall,fall
+fall048.jpg,fall,fall
+fall049.jpg,fall,fall
+fall050.jpg,fall,fall
+fall051.jpg,fall,fall
+fall052.jpg,fall,fall
+fall053.jpg,fall,fall
+fall054.jpg,fall,fall
+fall055.jpg,fall,fall
+fall056.jpg,fall,fall
+fall057.jpg,fall,fall
+fall058.jpg,fall,standing
+fall059.jpg,fall,fall
+fall061.jpg,fall,fall
+fall062.jpg,fall,fall
+fall063.jpg,fall,fall
+fall064.jpg,fall,fall
+fall065.jpg,fall,fall
+fall066.jpg,fall,fall
+fall067.jpg,fall,fall
+fall068.jpg,fall,fall
+fall069.jpg,fall,fall
+fall070.jpg,fall,fall
+not fallen002.jpg,sitting,sitting
+not fallen003.jpg,sitting,sitting
+not fallen004.jpg,sitting,sitting
+not fallen005.jpg,sitting,sitting
+not fallen006.jpg,sitting,sitting
+not fallen007.jpg,sitting,sitting
+not fallen008.jpg,sitting,standing
+not fallen009.jpg,sitting,sitting
+not fallen010.jpg,sitting,fall
+not fallen011.jpg,sitting,sitting
+not fallen013.jpg,sitting,sitting
+not fallen018.jpg,sitting,sitting
+not fallen037.png,sitting,fall
+not fallen041.png,sitting,fall
+not fallen001.jpg,standing,standing
+not fallen012.jpg,standing,sitting
+not fallen014.jpg,standing,sitting
+not fallen015.jpg,standing,standing
+not fallen016.jpg,standing,standing
+not fallen017.jpg,standing,standing
+not fallen019.jpg,standing,standing
+not fallen020.png,standing,standing
+not fallen021.png,standing,standing
+not fallen022.png,standing,standing
+not fallen023.png,standing,standing
+not fallen024.png,standing,standing
+not fallen025.png,standing,standing
+not fallen026.png,standing,standing
+not fallen027.png,standing,standing
+not fallen028.png,standing,standing
+not fallen029.png,standing,standing
+not fallen030.png,standing,standing
+not fallen031.png,standing,standing
+not fallen032.png,standing,standing
+not fallen033.png,standing,fall
+not fallen034.png,standing,fall
+not fallen035.png,standing,fall
+not fallen036.png,standing,standing
+not fallen038.png,standing,standing
+not fallen039.png,standing,standing
+not fallen040.png,standing,standing

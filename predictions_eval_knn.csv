@@ -1,0 +1,139 @@
+image,actual,predicted
+fall012.jpg,fall,fall
+fall024.jpg,fall,fall
+fall036.jpg,fall,fall
+fall037.jpg,fall,no_fall
+fall039.jpg,fall,fall
+fall040.jpg,fall,fall
+fall041.jpg,fall,fall
+fall042.jpg,fall,fall
+fall043.jpg,fall,fall
+fall044.jpg,fall,fall
+fall045.jpg,fall,fall
+fall046.jpg,fall,fall
+fall047.jpg,fall,fall
+fall048.jpg,fall,fall
+fall049.jpg,fall,no_fall
+fall050.jpg,fall,fall
+fall051.jpg,fall,fall
+fall052.jpg,fall,fall
+fall053.jpg,fall,fall
+fall054.jpg,fall,fall
+fall055.jpg,fall,fall
+fall056.jpg,fall,fall
+fall057.jpg,fall,fall
+fall058.jpg,fall,no_fall
+fall059.jpg,fall,fall
+fall061.jpg,fall,fall
+fall062.jpg,fall,fall
+fall063.jpg,fall,fall
+fall064.jpg,fall,fall
+fall065.jpg,fall,fall
+fall066.jpg,fall,fall
+fall067.jpg,fall,fall
+fall068.jpg,fall,fall
+fall069.jpg,fall,fall
+not fallen001.jpg,no_fall,no_fall
+not fallen002.jpg,no_fall,no_fall
+not fallen003.jpg,no_fall,no_fall
+not fallen004.jpg,no_fall,no_fall
+not fallen005.jpg,no_fall,no_fall
+not fallen006.jpg,no_fall,no_fall
+not fallen007.jpg,no_fall,no_fall
+not fallen008.jpg,no_fall,no_fall
+not fallen009.jpg,no_fall,no_fall
+not fallen010.jpg,no_fall,no_fall
+not fallen011.jpg,no_fall,no_fall
+not fallen012.jpg,no_fall,no_fall
+not fallen013.jpg,no_fall,no_fall
+not fallen014.jpg,no_fall,no_fall
+not fallen015.jpg,no_fall,no_fall
+not fallen016.jpg,no_fall,no_fall
+not fallen017.jpg,no_fall,no_fall
+not fallen018.jpg,no_fall,no_fall
+not fallen019.jpg,no_fall,no_fall
+not fallen020.png,no_fall,no_fall
+not fallen021.png,no_fall,no_fall
+not fallen022.png,no_fall,no_fall
+not fallen023.png,no_fall,no_fall
+not fallen024.png,no_fall,no_fall
+not fallen025.png,no_fall,no_fall
+not fallen026.png,no_fall,no_fall
+not fallen027.png,no_fall,no_fall
+not fallen028.png,no_fall,no_fall
+not fallen029.png,no_fall,no_fall
+not fallen030.png,no_fall,no_fall
+not fallen031.png,no_fall,no_fall
+not fallen032.png,no_fall,no_fall
+not fallen033.png,no_fall,fall
+not fallen034.png,no_fall,fall
+not fallen035.png,no_fall,no_fall
+not fallen036.png,no_fall,no_fall
+fall001.jpg,fall,fall
+fall003.jpg,fall,fall
+fall004.jpg,fall,fall
+fall005.jpg,fall,fall
+fall006.jpg,fall,fall
+fall007.jpg,fall,fall
+fall008.jpg,fall,fall
+fall009.jpg,fall,fall
+fall010.jpg,fall,fall
+fall011.jpg,fall,fall
+fall012.jpg,fall,fall
+fall013.jpg,fall,fall
+fall014.jpg,fall,fall
+fall015.jpg,fall,fall
+fall016.jpg,fall,fall
+fall017.jpg,fall,no_fall
+fall018.jpg,fall,fall
+fall019.jpg,fall,fall
+fall021.jpg,fall,fall
+fall022.jpg,fall,fall
+fall023.jpg,fall,fall
+fall024.jpg,fall,fall
+fall025.jpg,fall,fall
+fall026.jpg,fall,fall
+fall028.jpg,fall,no_fall
+fall029.jpg,fall,fall
+fall030.jpg,fall,fall
+fall031.jpg,fall,no_fall
+fall032.jpg,fall,fall
+fall033.jpg,fall,fall
+fall034.jpg,fall,fall
+fall035.jpg,fall,fall
+fall036.jpg,fall,fall
+not fallen118.jpg,no_fall,fall
+not fallen120.jpg,no_fall,no_fall
+not fallen121.jpg,no_fall,no_fall
+not fallen122.jpg,no_fall,no_fall
+not fallen123.jpg,no_fall,no_fall
+not fallen124.jpg,no_fall,no_fall
+not fallen125.jpg,no_fall,no_fall
+not fallen126.jpg,no_fall,no_fall
+not fallen127.jpg,no_fall,no_fall
+not fallen128.jpg,no_fall,no_fall
+not fallen129.jpg,no_fall,no_fall
+not fallen130.jpg,no_fall,no_fall
+not fallen131.jpg,no_fall,no_fall
+not fallen132.jpg,no_fall,fall
+not fallen133.jpg,no_fall,fall
+not fallen134.jpg,no_fall,no_fall
+not fallen135.jpg,no_fall,fall
+not fallen140.jpg,no_fall,no_fall
+not fallen141.jpg,no_fall,no_fall
+not fallen142.jpg,no_fall,fall
+not fallen143.jpg,no_fall,no_fall
+not fallen144.jpg,no_fall,fall
+not fallen145.jpg,no_fall,no_fall
+not fallen146.jpg,no_fall,no_fall
+not fallen147.jpg,no_fall,no_fall
+not fallen148.jpg,no_fall,no_fall
+not fallen150.jpg,no_fall,no_fall
+not fallen151.jpg,no_fall,no_fall
+not fallen152.jpg,no_fall,no_fall
+not fallen153.jpg,no_fall,no_fall
+not fallen155.jpg,no_fall,no_fall
+not fallen160.jpg,no_fall,no_fall
+not fallen161.jpg,no_fall,no_fall
+not fallen162.jpg,no_fall,no_fall
+not fallen163.jpg,no_fall,no_fall

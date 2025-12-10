@@ -1,0 +1,124 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+tf_env
+venv/
+ENV/
+env/
+tf_env/
+.venv/
+
+# =========================
+# Jupyter / Notebooks
+# =========================
+.ipynb_checkpoints/
+*.ipynb~
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Data (VERY IMPORTANT)
+# =========================
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+
+# Large files
+*.h5
+*.hdf5
+*.tfrecord
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# =========================
+# Models / Checkpoints
+# =========================
+models/
+checkpoints/
+weights/
+saved_models/
+
+# =========================
+# TensorFlow / Keras
+# =========================
+logs/
+graph.pbtxt
+
+# =========================
+# PyTorch
+# =========================
+*.pt
+*.pth
+
+# =========================
+# PyCharm / VSCode
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# Experiment tracking
+# =========================
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+
+# =========================
+# Temporary / Cache
+# =========================
+.cache/
+tmp/
+temp/
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# CUDA / GPU artifacts
+# =========================
+*.cubin
+*.fatbin
+*.gpu
