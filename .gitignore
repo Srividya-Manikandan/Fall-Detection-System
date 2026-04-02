@@ -49,6 +49,7 @@ dataset/
 datasets/
 raw_data/
 processed_data/
+*.csv
 
 # Large files
 *.h5

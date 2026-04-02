@@ -93,6 +93,12 @@ history = model.fit(
     epochs=10
 )
 
+# Save the trained model
+import os
+os.makedirs("models", exist_ok=True)
+model.save("models/vggnet_model.h5")
+print("✅ Saved VGGNet model to models/vggnet_model.h5")
+
 # ------------------------
 # 8. Evaluate on Test Set
 # ------------------------

@@ -40,6 +40,12 @@ def load_data():
     X_val_scaled   = scaler.transform(X_val)
     X_test_scaled  = scaler.transform(X_test)
 
+    # Save the scaler for inference
+    import joblib
+    import os
+    os.makedirs('models', exist_ok=True)
+    joblib.dump(scaler, 'models/scaler.pkl')
+
     return (
         X_train_scaled, 
         X_val_scaled, 

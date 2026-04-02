@@ -93,6 +93,13 @@ model = GradientBoostingClassifier()
 # (This remains the same, we only train on X_train)
 model.fit(X_train, y_train)
 
+# Save the trained model
+import joblib
+import os
+os.makedirs("models", exist_ok=True)
+joblib.dump(model, "models/gradient_boosting.pkl")
+print("✅ Saved Gradient Boosting model to models/gradient_boosting.pkl")
+
 # -----------------------------
 # 4. Predict on COMBINED set
 # -----------------------------
